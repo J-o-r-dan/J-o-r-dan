@@ -14,8 +14,6 @@ Open to full-time remote software engineering opportunities with early-stage US 
 
 Experienced in working effectively across international time zones and collaborating directly with US-based teams.
 
-My professional work has been developed within proprietary codebases.
-
 ## Startup Experience
 
 ### CareSend — Software Engineer
@@ -27,6 +25,7 @@ May 2021 – August 2026 · Remote
 - Contributed to technical architecture, data modelling and engineering decisions.
 - Developed reusable components, utility functions and shared types across the product.
 - Collaborated remotely across time zones within a small cross-functional team.
+- My work here was developed within proprietary codebases.
 
 ## Technical Skills
 
