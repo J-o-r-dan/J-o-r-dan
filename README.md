@@ -12,7 +12,7 @@ I'm now looking for my next early-stage startup where I can have real ownership 
 
 Open to full-time remote software engineering opportunities with early-stage US startups.
 
-Experienced in working effectively across international time zones and collaborating directly with US-based teams.
+Experienced in working effectively across international time zones.
 
 ## Startup Experience
 
